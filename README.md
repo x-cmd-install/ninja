@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,398 · **Forks**: 1,874 · **Open issues**: 1,170 · **Contributors**: 303
+- **Stars**: 13,400 · **Forks**: 1,875 · **Open issues**: 1,170 · **Contributors**: 303
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 18 | 2 | 3 | 0 |
-| last60d | 2026-10-01 | 0 | 9 | 36 | 2 | 6 | 10 |
-| 90d | 2026-09-01 | 0 | 17 | 41 | 3 | 7 | 24 |
-| last180d | 2026-06-03 | 0 | 32 | 51 | 18 | 8 | 43 |
-| 360d | 2025-12-05 | 0 | 65 | 72 | 36 | 19 | 119 |
-| last720d | 2024-12-10 | 3 | 110 | 86 | 90 | 40 | 320 |
+| 30d | 2026-11-01 | 0 | 1 | 16 | 2 | 3 | 0 |
+| last60d | 2026-10-02 | 0 | 9 | 36 | 2 | 6 | 10 |
+| 90d | 2026-09-02 | 0 | 17 | 41 | 3 | 7 | 24 |
+| last180d | 2026-06-04 | 0 | 32 | 51 | 18 | 8 | 43 |
+| 360d | 2025-12-06 | 0 | 65 | 72 | 36 | 19 | 119 |
+| last720d | 2024-12-11 | 3 | 109 | 86 | 90 | 40 | 318 |
 
 ## Release assets
 
@@ -77,7 +77,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **224** distros on [repology.org](https://repology.org/project/ninja). **89** are ✅ on the latest upstream release, **100** are ⚠️ on an older version.
+Reported by **222** distros on [repology.org](https://repology.org/project/ninja). **89** are ✅ on the latest upstream release, **98** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -103,4 +103,4 @@ Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T06:22:47Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T14:27:56Z._
