@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.13.2` (2025-11-20)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 13,399 · **Forks**: 1,878 · **Open issues**: 1,170 · **Contributors**: 304
+- **Stars**: 13,400 · **Forks**: 1,881 · **Open issues**: 1,170 · **Contributors**: 304
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 987 · **Open PRs**: 129 · **Closed issues**: 861 · **Open issues**: 309 · **Commits**: 3503
+- **Releases**: 28 · **Merged PRs**: 988 · **Open PRs**: 130 · **Closed issues**: 861 · **Open issues**: 309 · **Commits**: 3505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 2 | 17 | 2 | 3 | 1 |
-| last60d | 2026-10-03 | 0 | 10 | 37 | 2 | 6 | 11 |
-| 90d | 2026-09-03 | 0 | 18 | 42 | 3 | 7 | 25 |
-| last180d | 2026-06-05 | 0 | 32 | 52 | 17 | 8 | 44 |
-| 360d | 2025-12-07 | 0 | 66 | 73 | 36 | 19 | 120 |
-| last720d | 2024-12-12 | 3 | 110 | 87 | 90 | 40 | 319 |
+| 30d | 2026-11-03 | 0 | 3 | 18 | 2 | 3 | 2 |
+| last60d | 2026-10-04 | 0 | 11 | 38 | 2 | 6 | 12 |
+| 90d | 2026-09-04 | 0 | 19 | 43 | 3 | 7 | 26 |
+| last180d | 2026-06-06 | 0 | 33 | 53 | 16 | 8 | 45 |
+| 360d | 2025-12-08 | 0 | 67 | 74 | 36 | 19 | 121 |
+| last720d | 2024-12-13 | 3 | 111 | 88 | 90 | 40 | 321 |
 
 ## Release assets
 
@@ -77,7 +77,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **224** distros on [repology.org](https://repology.org/project/ninja). **89** are ✅ on the latest upstream release, **100** are ⚠️ on an older version.
+Reported by **225** distros on [repology.org](https://repology.org/project/ninja). **90** are ✅ on the latest upstream release, **99** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -103,4 +103,4 @@ Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:15:00Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:55:24Z._
