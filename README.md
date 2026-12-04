@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,400 · **Forks**: 1,881 · **Open issues**: 1,170 · **Contributors**: 304
+- **Stars**: 13,404 · **Forks**: 1,882 · **Open issues**: 1,170 · **Contributors**: 304
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 3 | 18 | 2 | 3 | 2 |
-| last60d | 2026-10-04 | 0 | 11 | 38 | 2 | 6 | 12 |
-| 90d | 2026-09-04 | 0 | 19 | 43 | 3 | 7 | 26 |
-| last180d | 2026-06-06 | 0 | 33 | 53 | 16 | 8 | 45 |
-| 360d | 2025-12-08 | 0 | 67 | 74 | 36 | 19 | 121 |
-| last720d | 2024-12-13 | 3 | 111 | 88 | 90 | 40 | 321 |
+| 30d | 2026-11-04 | 0 | 2 | 18 | 2 | 3 | 2 |
+| last60d | 2026-10-05 | 0 | 10 | 38 | 2 | 6 | 12 |
+| 90d | 2026-09-05 | 0 | 18 | 43 | 3 | 7 | 26 |
+| last180d | 2026-06-07 | 0 | 33 | 53 | 16 | 8 | 45 |
+| 360d | 2025-12-09 | 0 | 67 | 74 | 36 | 18 | 121 |
+| last720d | 2024-12-14 | 3 | 111 | 88 | 90 | 40 | 321 |
 
 ## Release assets
 
@@ -75,25 +75,6 @@ Lowest-scoring checks:
 | [ninja-win.zip](https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip) | 284.7 KiB | `other` |
 | [ninja-winarm64.zip](https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-winarm64.zip) | 264.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **225** distros on [repology.org](https://repology.org/project/ninja). **90** are ✅ on the latest upstream release, **99** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.13.2` | ✅ latest |
-| Debian 14 | `1.13.2` | ✅ latest |
-| Debian 13 | `1.12.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.13.2` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.11.1` | ⚠️ outdated |
-| Arch | `1.13.2` | ✅ latest |
-| Homebrew | `1.13.2` | ✅ latest |
-| Fedora rawhide | `1.13.2` | ✅ latest |
-| Nix unstable | `1.13.2` | ✅ latest |
-| Void | `1.13.2` | ✅ latest |
-| Alpine edge | `1.13.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.13.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ninja` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +84,4 @@ Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T23:55:24Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T13:04:02Z._
