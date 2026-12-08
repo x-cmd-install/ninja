@@ -1,3 +1,25 @@
+- repo: distri
+  srcname: ninja
+  binname: ninja
+  visiblename: ninja
+  version: 1.10.0
+  origversion: 1.10.0-4
+  status: outdated
+- repo: chromebrew
+  srcname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: null
+  status: newest
+  summary: a small build system with a focus on speed
+  licenses:
+    - GPL-2
+- repo: conancenter
+  srcname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: null
+  status: newest
 - repo: conancenter
   srcname: ninja
   visiblename: ninja
@@ -40,26 +62,6 @@
   version: 1.10.2
   origversion: null
   status: legacy
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.13.2
-  origversion: 1.13.2-1
-  status: newest
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - misc
-- repo: distri
-  srcname: ninja
-  binname: ninja
-  visiblename: ninja
-  version: 1.10.0
-  origversion: 1.10.0-4
-  status: outdated
 - repo: crux_37
   subrepo: core
   srcname: ninja
@@ -70,19 +72,38 @@
   summary: Small build system with a focus on speed
   maintainers:
     - core-ports@crux.nu
-- repo: alpine_3_19
-  subrepo: community
+- repo: parrot
+  subrepo: parrot/main
   srcname: ninja-build
-  binname: ninja-is-really-ninja
-  visiblename: ninja-is-really-ninja
-  version: 1.11.1
-  origversion: 1.11.1-r4
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.12.1
+  origversion: 1.12.1-1
   status: outdated
-  summary: compat symlink to make ninja really ninja
   maintainers:
-    - simon@bl4ckb0ne.ca
-  licenses:
-    - Apache-2.0
+    - fgeyer@debian.org
+  categories:
+    - misc
+- repo: pclinuxos
+  srcname: ninja
+  visiblename: ninja
+  version: 1.13.1
+  origversion: 1.13.1-1pclos2025
+  status: outdated
+  summary: A small build system with a focus on speed
+  categories:
+    - Development/Tools
+- repo: starkos
+  subrepo: main
+  srcname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: 1.13.2-1
+  status: newest
+  summary: Small build system with a focus on speed
+  maintainers:
+    - starkos@disroot.org
 - repo: crux_38
   subrepo: core
   srcname: ninja
@@ -93,38 +114,100 @@
   summary: Small build system with a focus on speed
   maintainers:
     - core-ports@crux.nu
-- repo: arch
-  subrepo: extra
-  srcname: ninja
-  binname: ninja
+- repo: nix_stable_25_05
+  srcname: ninja_1_11
   visiblename: ninja
-  version: 1.13.2
-  origversion: 1.13.2-3
-  status: newest
+  version: 1.11.1
+  origversion: null
+  status: legacy
   summary: Small build system with a focus on speed
+  maintainers:
+    - aseipp@pobox.com
+    - bjorn.forsman@gmail.com
+    - orivej@gmx.fr
   licenses:
     - Apache-2.0
-- repo: slackware_current
-  subrepo: slackware
-  binname: ninja
+- repo: nix_stable_25_11
+  srcname: ninja
   visiblename: ninja
+  version: 1.13.1
+  origversion: null
+  status: outdated
+  summary: Small build system with a focus on speed
+  maintainers:
+    - aseipp@pobox.com
+    - bjorn.forsman@gmail.com
+    - orivej@gmx.fr
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: ninja_1_11
+  visiblename: ninja
+  version: 1.11.1
+  origversion: null
+  status: legacy
+  summary: Small build system with a focus on speed
+  maintainers:
+    - aseipp@pobox.com
+    - bjorn.forsman@gmail.com
+    - orivej@gmx.fr
+  licenses:
+    - Apache-2.0
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.12.1
+  origversion: 1.12.1-1+apertis0
+  status: outdated
+  maintainers:
+    - fgeyer@debian.org
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.12.1
+  origversion: 1.12.1-1+apertis0
+  status: outdated
+  maintainers:
+    - fgeyer@debian.org
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.10.1
+  origversion: 1.10.1-1
+  status: outdated
+  maintainers:
+    - fgeyer@debian.org
+  categories:
+    - devel
+- repo: chocolatey
+  binname: ninja
+  visiblename: Ninja
   version: 1.13.2
   origversion: null
   status: newest
+  summary: a small build system with a focus on speed
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.12.1
+  origversion: 1.12.1-1
+  status: outdated
   maintainers:
-    - volkerdi@slackware.com
-- repo: aur
-  srcname: ninja-git
-  binname: ninja-git
-  visiblename: ninja-git
-  version: 1.11.1.r197.g903a05ce
-  origversion: 2:1.11.1.r197.g903a05ce-1
-  status: rolling
-  summary: Small build system with a focus on speed
-  maintainers:
-    - intelfx@aur
-  licenses:
-    - Apache
+    - fgeyer@debian.org
+  categories:
+    - devel
 - repo: adelie_current
   subrepo: user
   srcname: ninja
@@ -266,23 +349,27 @@
     - simon@bl4ckb0ne.ca
   licenses:
     - Apache-2.0
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: ninja
-  visiblename: ninja
-  version: 1.10.2
-  origversion: null
+- repo: alpine_3_19
+  subrepo: community
+  srcname: ninja-build
+  binname: ninja-is-really-ninja
+  visiblename: ninja-is-really-ninja
+  version: 1.11.1
+  origversion: 1.11.1-r4
   status: outdated
+  summary: compat symlink to make ninja really ninja
   maintainers:
-    - volkerdi@slackware.com
-- repo: apertis_v2026
-  subrepo: v2026/development
+    - simon@bl4ckb0ne.ca
+  licenses:
+    - Apache-2.0
+- repo: apertis_v2024
+  subrepo: v2024/development
   srcname: ninja-build
   binnames:
     - ninja-build
   visiblename: ninja-build
-  version: 1.12.1
-  origversion: 1.12.1-1+apertis0
+  version: 1.11.1
+  origversion: 1.11.1-2~deb12u1+apertis0
   status: outdated
   maintainers:
     - fgeyer@debian.org
@@ -390,27 +477,6 @@
     - cielesti@protonmail.com
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: ninja-mem
-  binname: ninja-mem
-  visiblename: ninja-mem
-  version: v1.12.1
-  origversion: v1.12.1-2
-  status: outdated
-  summary: Small build system with a focus on speed (with trashing feature)
-  maintainers:
-    - bartus@aur
-  licenses:
-    - Apache
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: ninja
-  visiblename: ninja
-  version: 1.13.2
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: alpine_3_24
   subrepo: community
   srcname: ninja-build
@@ -424,7 +490,44 @@
     - achill@achill.org
   licenses:
     - Apache-2.0
+- repo: arch
+  subrepo: extra
+  srcname: ninja
+  binname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: 1.13.2-3
+  status: newest
+  summary: Small build system with a focus on speed
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_24
+  subrepo: community
+  srcname: ninja-build
+  binname: ninja-is-really-ninja
+  visiblename: ninja-is-really-ninja
+  version: 1.13.2
+  origversion: 1.13.2-r1
+  status: newest
+  summary: compat symlink to make ninja really ninja
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ninja-build
+  binname: ninja-build
+  visiblename: ninja-build
+  version: 1.13.2
+  origversion: 1.13.2-r1
+  status: newest
+  summary: Small build system with a focus on speed
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
   subrepo: community
   srcname: ninja-build
   binname: ninja-is-really-ninja
@@ -545,17 +648,19 @@
   status: outdated
   maintainers:
     - fgeyer@debian.org
-- repo: apertis_v2024
-  subrepo: v2024/development
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: ninja-build
   binnames:
     - ninja-build
   visiblename: ninja-build
-  version: 1.11.1
-  origversion: 1.11.1-2~deb12u1+apertis0
-  status: outdated
+  version: 1.13.2
+  origversion: 1.13.2-1
+  status: newest
   maintainers:
     - fgeyer@debian.org
+  categories:
+    - misc
 - repo: apertis_v2025
   subrepo: v2025/development
   srcname: ninja-build
@@ -567,17 +672,30 @@
   status: outdated
   maintainers:
     - fgeyer@debian.org
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.12.1
-  origversion: 1.12.1-1+apertis0
-  status: outdated
+- repo: aur
+  srcname: ninja-git
+  binname: ninja-git
+  visiblename: ninja-git
+  version: 1.13.2.r241.g2d5f9338
+  origversion: 2:1.13.2.r241.g2d5f9338-1
+  status: rolling
+  summary: Small build system with a focus on speed
   maintainers:
-    - fgeyer@debian.org
+    - intelfx@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: ninja-mem
+  binname: ninja-mem
+  visiblename: ninja-mem
+  version: v1.12.1
+  origversion: v1.12.1-2
+  status: outdated
+  summary: Small build system with a focus on speed (with trashing feature)
+  maintainers:
+    - bartus@aur
+  licenses:
+    - Apache
 - repo: aur
   srcname: ninja-noemacs-git
   binname: ninja-noemacs-git
@@ -724,28 +842,6 @@
   summary: Small build system with a focus on speed (zsh completions)
   licenses:
     - Apache-2.0
-- repo: chocolatey
-  binname: ninja
-  visiblename: Ninja
-  version: 1.13.2
-  origversion: null
-  status: newest
-  summary: a small build system with a focus on speed
-- repo: chromebrew
-  srcname: ninja
-  visiblename: ninja
-  version: 1.13.2
-  origversion: null
-  status: newest
-  summary: a small build system with a focus on speed
-  licenses:
-    - GPL-2
-- repo: conancenter
-  srcname: ninja
-  visiblename: ninja
-  version: 1.13.2
-  origversion: null
-  status: newest
 - repo: cygwin
   srcname: ninja
   binname: ninja
@@ -929,15 +1025,19 @@
     - fallback-mnt-exherbo@repology
   categories:
     - sys-devel
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: ninja
-  visiblename: ninja
-  version: 1.10.2
-  origversion: null
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.11.1
+  origversion: 1.11.1-2~deb12u1
   status: outdated
   maintainers:
-    - volkerdi@slackware.com
+    - fgeyer@debian.org
+  categories:
+    - misc
 - repo: exherbo
   subrepo: arbor
   srcname: sys-devel/ninja
@@ -951,22 +1051,6 @@
   categories:
     - sys-devel
 - repo: fedora_40
-  subrepo: release
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-    - ninja-build-debuginfo
-    - ninja-build-debugsource
-  visiblename: ninja-build
-  version: 1.11.1
-  origversion: 1.11.1-7.fc40
-  status: legacy
-  summary: Small build system with a focus on speed
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: ninja-build
   binnames:
@@ -978,6 +1062,22 @@
   version: 1.12.1
   origversion: 1.12.1-1.fc40
   status: outdated
+  summary: Small build system with a focus on speed
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+    - ninja-build-debuginfo
+    - ninja-build-debugsource
+  visiblename: ninja-build
+  version: 1.11.1
+  origversion: 1.11.1-7.fc40
+  status: legacy
   summary: Small build system with a focus on speed
   licenses:
     - Apache-2.0
@@ -1099,6 +1199,19 @@
     - Apache-2.0
   categories:
     - dev-build
+- repo: raspbian_stable
+  subrepo: main
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.12.1
+  origversion: 1.12.1-1
+  status: outdated
+  maintainers:
+    - fgeyer@debian.org
+  categories:
+    - misc
 - repo: gentoo
   srcname: dev-build/ninja
   visiblename: dev-build/ninja
@@ -1239,6 +1352,19 @@
     - demm@kaosx.us
   licenses:
     - Apache
+- repo: raspbian_testing
+  subrepo: main
+  srcname: ninja-build
+  binnames:
+    - ninja-build
+  visiblename: ninja-build
+  version: 1.13.2
+  origversion: 1.13.2-1
+  status: newest
+  maintainers:
+    - fgeyer@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-build/ninja
   visiblename: dev-build/ninja
@@ -1451,6 +1577,17 @@
   summary: Ninja is a small build system with a focus on speed (mingw-w64)
   licenses:
     - spdx:Apache-2.0
+- repo: openeuler_20_03_lts_sp4
+  srcname: ninja-build
+  visiblename: ninja-build
+  version: 1.8.2
+  origversion: 1.8.2-8.oe2003sp4
+  status: outdated
+  summary: A small build system with a focus on speed
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
 - repo: msys2_clangarm64
   srcname: mingw-w64-ninja
   binname: mingw-w64-clang-aarch64-ninja
@@ -1489,7 +1626,7 @@
   binname: ninja-vim
   visiblename: ninja-vim
   version: 1.13.2
-  origversion: 1.13.2-2
+  origversion: 1.13.2-3
   status: newest
   summary: Ninja is a small build system with a focus on speed (vim mode)
   licenses:
@@ -1500,7 +1637,7 @@
   binname: ninja
   visiblename: ninja
   version: 1.13.2
-  origversion: 1.13.2-2
+  origversion: 1.13.2-3
   status: newest
   summary: Ninja is a small build system with a focus on speed
   licenses:
@@ -1567,57 +1704,6 @@
     - orivej@gmx.fr
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: ninja_1_11
-  visiblename: ninja
-  version: 1.11.1
-  origversion: null
-  status: legacy
-  summary: Small build system with a focus on speed
-  maintainers:
-    - aseipp@pobox.com
-    - bjorn.forsman@gmail.com
-    - orivej@gmx.fr
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: ninja
-  visiblename: ninja
-  version: 1.13.1
-  origversion: null
-  status: outdated
-  summary: Small build system with a focus on speed
-  maintainers:
-    - aseipp@pobox.com
-    - bjorn.forsman@gmail.com
-    - orivej@gmx.fr
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: ninja_1_11
-  visiblename: ninja
-  version: 1.11.1
-  origversion: null
-  status: legacy
-  summary: Small build system with a focus on speed
-  maintainers:
-    - aseipp@pobox.com
-    - bjorn.forsman@gmail.com
-    - orivej@gmx.fr
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_26_05
-  srcname: ninja
-  visiblename: ninja
-  version: 1.13.2
-  origversion: null
-  status: newest
-  summary: Small build system with a focus on speed
-  maintainers:
-    - aseipp@pobox.com
-    - bjorn.forsman@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: azure-sdk-for-cpp.ninja
   visiblename: ninja
@@ -1633,23 +1719,23 @@
   categories:
     - azure-sdk-for-cpp
 - repo: nix_stable_26_05
-  srcname: ninja_1_11
+  srcname: ninja
   visiblename: ninja
-  version: 1.11.1
+  version: 1.13.2
   origversion: null
-  status: legacy
+  status: newest
   summary: Small build system with a focus on speed
   maintainers:
     - aseipp@pobox.com
     - bjorn.forsman@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_26_11
-  srcname: ninja
+- repo: nix_stable_26_05
+  srcname: ninja_1_11
   visiblename: ninja
-  version: 1.13.2
+  version: 1.11.1
   origversion: null
-  status: newest
+  status: legacy
   summary: Small build system with a focus on speed
   maintainers:
     - aseipp@pobox.com
@@ -1670,6 +1756,18 @@
     - Apache-2.0
   categories:
     - azure-sdk-for-cpp
+- repo: nix_stable_26_11
+  srcname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: null
+  status: newest
+  summary: Small build system with a focus on speed
+  maintainers:
+    - aseipp@pobox.com
+    - bjorn.forsman@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_11
   srcname: ninja_1_11
   visiblename: ninja
@@ -1743,17 +1841,19 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: openeuler_20_03_lts_sp4
+- repo: ubuntu_20_04
+  subrepo: focal/universe
   srcname: ninja-build
+  binnames:
+    - ninja-build
   visiblename: ninja-build
-  version: 1.8.2
-  origversion: 1.8.2-8.oe2003sp4
+  version: 1.10.0
+  origversion: 1.10.0-1build1
   status: outdated
-  summary: A small build system with a focus on speed
-  licenses:
-    - ASL 2.0
+  maintainers:
+    - fgeyer@debian.org
   categories:
-    - Unspecified
+    - universe/devel
 - repo: openeuler_22_03_lts_sp3
   srcname: ninja-build
   binnames:
@@ -2064,19 +2164,6 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.12.1
-  origversion: 1.12.1-1
-  status: outdated
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: ninja-build
   binnames:
@@ -2089,15 +2176,6 @@
     - fgeyer@debian.org
   categories:
     - devel
-- repo: pclinuxos
-  srcname: ninja
-  visiblename: ninja
-  version: 1.13.1
-  origversion: 1.13.1-1pclos2025
-  status: outdated
-  summary: A small build system with a focus on speed
-  categories:
-    - Development/Tools
 - repo: pisi_main
   subrepo: core
   srcname: system/devel/ninja
@@ -2154,71 +2232,6 @@
   version: 1.13.2
   origversion: 1.13.2-1
   status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.10.1
-  origversion: 1.10.1-1
-  status: outdated
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - devel
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.12.1
-  origversion: 1.12.1-1
-  status: outdated
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - devel
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.11.1
-  origversion: 1.11.1-2~deb12u1
-  status: outdated
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.12.1
-  origversion: 1.12.1-1
-  status: outdated
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.13.2
-  origversion: 1.13.2-1
-  status: newest
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - misc
 - repo: rocky_8
   subrepo: PowerTools
   srcname: ninja-build
@@ -2344,6 +2357,42 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: ninja
+  visiblename: ninja
+  version: 1.10.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: ninja
+  visiblename: ninja
+  version: 1.13.2
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: ninja
+  visiblename: ninja
+  version: 1.10.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: slitaz_i486
   srcname: ninja
   binname: ninja
@@ -2446,16 +2495,6 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
-- repo: starkos
-  subrepo: main
-  srcname: ninja
-  visiblename: ninja
-  version: 1.13.2
-  origversion: 1.13.2-1
-  status: newest
-  summary: Small build system with a focus on speed
-  maintainers:
-    - starkos@disroot.org
 - repo: t2
   srcname: ninja
   visiblename: ninja
@@ -2554,19 +2593,6 @@
   visiblename: ninja-build
   version: 1.8.2
   origversion: 1.8.2-1
-  status: outdated
-  maintainers:
-    - fgeyer@debian.org
-  categories:
-    - universe/devel
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: ninja-build
-  binnames:
-    - ninja-build
-  visiblename: ninja-build
-  version: 1.10.0
-  origversion: 1.10.0-1build1
   status: outdated
   maintainers:
     - fgeyer@debian.org
