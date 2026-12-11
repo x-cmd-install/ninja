@@ -14,13 +14,13 @@ x install ninja
 
 ## 代码洞察
 
-合计: **30,973** 行代码（覆盖前 5 种语言、共 **144** 个文件）。
+合计: **30,960** 行代码（覆盖前 5 种语言、共 **144** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 21,759 | 3,503 | 3,718 | 80 |
+| Cpp | 21,736 | 3,503 | 3,720 | 80 |
 | Python | 3,595 | 426 | 602 | 16 |
-| CHeader | 2,077 | 1,642 | 772 | 46 |
+| CHeader | 2,087 | 1,654 | 778 | 46 |
 | CppHeader | 1,537 | 160 | 252 | 1 |
 | AsciiDoc | 1,153 | 0 | 308 | 1 |
 
@@ -43,27 +43,27 @@ x install ninja
 ## 发布
 
 - **最新版本**: `v1.13.2` (2025-11-20)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 13,413 · **Fork**: 1,881 · **开放 issue**: 1,171 · **贡献者**: 304
+- **Star**: 13,415 · **Fork**: 1,881 · **开放 issue**: 1,171 · **贡献者**: 304
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 988 · **开放 PR**: 132 · **已关闭 issue**: 861 · **开放 issue**: 310 · **提交数**: 3505
+- **发布数**: 28 · **已合并 PR**: 989 · **开放 PR**: 131 · **已关闭 issue**: 861 · **开放 issue**: 310 · **提交数**: 3507
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 2 | 18 | 0 | 3 | 2 |
-| last60d | 2026-10-11 | 0 | 10 | 39 | 2 | 6 | 12 |
-| 90d | 2026-09-11 | 0 | 18 | 45 | 3 | 8 | 26 |
-| last180d | 2026-06-13 | 0 | 30 | 55 | 15 | 9 | 41 |
-| 360d | 2025-12-15 | 0 | 66 | 76 | 35 | 19 | 120 |
-| last720d | 2024-12-20 | 3 | 110 | 90 | 90 | 40 | 318 |
+| 30d | 2026-11-11 | 0 | 3 | 17 | 0 | 3 | 2 |
+| last60d | 2026-10-12 | 0 | 11 | 38 | 2 | 6 | 12 |
+| 90d | 2026-09-12 | 0 | 19 | 44 | 3 | 8 | 27 |
+| last180d | 2026-06-14 | 0 | 28 | 53 | 15 | 9 | 42 |
+| 360d | 2025-12-16 | 0 | 67 | 75 | 35 | 19 | 121 |
+| last720d | 2024-12-21 | 3 | 111 | 89 | 90 | 40 | 320 |
 
 ## Release 资产
 
@@ -75,25 +75,6 @@ x install ninja
 | [ninja-win.zip](https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip) | 284.7 KiB | `other` |
 | [ninja-winarm64.zip](https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-winarm64.zip) | 264.0 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ninja) 上共有 **227** 个发行版报告此项目。**92** 个 ✅ 已是最新上游版本，**99** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.13.2` | ✅ latest |
-| Debian 14 | `1.13.2` | ✅ latest |
-| Debian 13 | `1.12.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.13.2` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.11.1` | ⚠️ outdated |
-| Arch | `1.13.2` | ✅ latest |
-| Homebrew | `1.13.2` | ✅ latest |
-| Fedora rawhide | `1.13.2` | ✅ latest |
-| Nix unstable | `1.13.2` | ✅ latest |
-| Void | `1.13.2` | ✅ latest |
-| Alpine edge | `1.13.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.13.2` | ✅ latest |
-
 ## 改进这些数据
 
 ninja 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ninja` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +84,4 @@ ninja 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T13:08:50Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T13:49:07Z._
