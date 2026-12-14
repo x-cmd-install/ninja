@@ -48,22 +48,22 @@ x install ninja
 
 ## 流行度
 
-- **Star**: 13,417 · **Fork**: 1,880 · **开放 issue**: 1,172 · **贡献者**: 304
+- **Star**: 13,420 · **Fork**: 1,880 · **开放 issue**: 1,172 · **贡献者**: 304
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 989 · **开放 PR**: 131 · **已关闭 issue**: 861 · **开放 issue**: 311 · **提交数**: 3507
+- **发布数**: 28 · **已合并 PR**: 989 · **开放 PR**: 132 · **已关闭 issue**: 861 · **开放 issue**: 311 · **提交数**: 3507
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 16 | 0 | 4 | 1 |
-| last60d | 2026-10-14 | 0 | 10 | 38 | 2 | 7 | 7 |
-| 90d | 2026-09-14 | 0 | 18 | 44 | 3 | 9 | 22 |
-| last180d | 2026-06-16 | 0 | 28 | 53 | 15 | 10 | 41 |
-| 360d | 2025-12-18 | 0 | 67 | 75 | 34 | 20 | 120 |
-| last720d | 2024-12-23 | 3 | 111 | 89 | 90 | 41 | 320 |
+| 30d | 2026-11-14 | 0 | 3 | 17 | 0 | 4 | 1 |
+| last60d | 2026-10-15 | 0 | 9 | 38 | 2 | 7 | 7 |
+| 90d | 2026-09-15 | 0 | 17 | 45 | 2 | 9 | 22 |
+| last180d | 2026-06-17 | 0 | 28 | 54 | 14 | 10 | 41 |
+| 360d | 2025-12-19 | 0 | 67 | 76 | 34 | 20 | 120 |
+| last720d | 2024-12-24 | 3 | 111 | 90 | 90 | 41 | 320 |
 
 ## Release 资产
 
@@ -75,6 +75,25 @@ x install ninja
 | [ninja-win.zip](https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip) | 284.7 KiB | `other` |
 | [ninja-winarm64.zip](https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-winarm64.zip) | 264.0 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ninja) 上共有 **227** 个发行版报告此项目。**92** 个 ✅ 已是最新上游版本，**99** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.13.2` | ✅ latest |
+| Debian 14 | `1.13.2` | ✅ latest |
+| Debian 13 | `1.12.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.13.2` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.11.1` | ⚠️ outdated |
+| Arch | `1.13.2` | ✅ latest |
+| Homebrew | `1.13.2` | ✅ latest |
+| Fedora rawhide | `1.13.2` | ✅ latest |
+| Nix unstable | `1.13.2` | ✅ latest |
+| Void | `1.13.2` | ✅ latest |
+| Alpine edge | `1.13.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.13.2` | ✅ latest |
+
 ## 改进这些数据
 
 ninja 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ninja` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +103,4 @@ ninja 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T11:49:50Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T12:35:58Z._
