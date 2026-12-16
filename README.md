@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,424 · **Forks**: 1,883 · **Open issues**: 1,172 · **Contributors**: 304
+- **Stars**: 13,424 · **Forks**: 1,886 · **Open issues**: 1,172 · **Contributors**: 304
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 989 · **Open PRs**: 133 · **Closed issues**: 861 · **Open issues**: 311 · **Commits**: 3507
+- **Releases**: 28 · **Merged PRs**: 989 · **Open PRs**: 135 · **Closed issues**: 861 · **Open issues**: 311 · **Commits**: 3507
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 3 | 17 | 0 | 3 | 1 |
-| last60d | 2026-10-16 | 0 | 9 | 39 | 2 | 7 | 7 |
-| 90d | 2026-09-16 | 0 | 17 | 46 | 2 | 9 | 22 |
-| last180d | 2026-06-18 | 0 | 28 | 55 | 12 | 10 | 41 |
-| 360d | 2025-12-20 | 0 | 67 | 77 | 34 | 20 | 120 |
-| last720d | 2024-12-25 | 3 | 111 | 91 | 90 | 41 | 320 |
+| 30d | 2026-11-16 | 0 | 2 | 15 | 0 | 2 | 1 |
+| last60d | 2026-10-17 | 0 | 8 | 41 | 2 | 7 | 7 |
+| 90d | 2026-09-17 | 0 | 17 | 48 | 2 | 9 | 22 |
+| last180d | 2026-06-19 | 0 | 28 | 56 | 12 | 10 | 41 |
+| 360d | 2025-12-21 | 0 | 67 | 79 | 34 | 20 | 120 |
+| last720d | 2024-12-26 | 3 | 111 | 93 | 90 | 41 | 320 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:31:45Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:08:22Z._
