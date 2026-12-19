@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 14 | 0 | 2 | 1 |
-| last60d | 2026-10-19 | 0 | 7 | 39 | 2 | 7 | 7 |
-| 90d | 2026-09-19 | 0 | 17 | 49 | 2 | 9 | 22 |
-| last180d | 2026-06-21 | 0 | 28 | 57 | 12 | 10 | 41 |
-| 360d | 2025-12-23 | 0 | 67 | 80 | 34 | 20 | 120 |
-| last720d | 2024-12-28 | 3 | 111 | 93 | 90 | 41 | 320 |
+| 30d | 2026-11-19 | 0 | 2 | 14 | 0 | 2 | 1 |
+| last60d | 2026-10-20 | 0 | 7 | 38 | 2 | 7 | 7 |
+| 90d | 2026-09-20 | 0 | 17 | 49 | 2 | 9 | 22 |
+| last180d | 2026-06-22 | 0 | 27 | 57 | 12 | 10 | 41 |
+| 360d | 2025-12-24 | 0 | 67 | 80 | 34 | 20 | 120 |
+| last720d | 2024-12-29 | 3 | 111 | 93 | 90 | 41 | 320 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:01:47Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T03:57:45Z._
