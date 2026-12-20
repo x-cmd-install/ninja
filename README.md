@@ -14,15 +14,15 @@ x install ninja
 
 ## Code insight
 
-Total: **30,960** lines of code across **144** files in the top 5 languages.
+Total: **30,995** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 21,736 | 3,503 | 3,720 | 80 |
+| Cpp | 21,751 | 3,521 | 3,725 | 80 |
 | Python | 3,595 | 426 | 602 | 16 |
 | CHeader | 2,087 | 1,654 | 778 | 46 |
 | CppHeader | 1,537 | 160 | 252 | 1 |
-| AsciiDoc | 1,153 | 0 | 308 | 1 |
+| AsciiDoc | 1,170 | 0 | 312 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.13.2` (2025-11-20)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-19
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 13,425 · **Forks**: 1,889 · **Open issues**: 1,172 · **Contributors**: 304
+- **Stars**: 13,428 · **Forks**: 1,889 · **Open issues**: 1,172 · **Contributors**: 306
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 989 · **Open PRs**: 136 · **Closed issues**: 861 · **Open issues**: 311 · **Commits**: 3507
+- **Releases**: 28 · **Merged PRs**: 991 · **Open PRs**: 135 · **Closed issues**: 863 · **Open issues**: 309 · **Commits**: 3512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 2 | 14 | 0 | 2 | 1 |
-| last60d | 2026-10-20 | 0 | 7 | 38 | 2 | 7 | 7 |
-| 90d | 2026-09-20 | 0 | 17 | 49 | 2 | 9 | 22 |
-| last180d | 2026-06-22 | 0 | 27 | 57 | 12 | 10 | 41 |
-| 360d | 2025-12-24 | 0 | 67 | 80 | 34 | 20 | 120 |
-| last720d | 2024-12-29 | 3 | 111 | 93 | 90 | 41 | 320 |
+| 30d | 2026-11-20 | 0 | 2 | 14 | 0 | 2 | 4 |
+| last60d | 2026-10-21 | 0 | 8 | 37 | 2 | 7 | 10 |
+| 90d | 2026-09-21 | 0 | 18 | 48 | 2 | 9 | 25 |
+| last180d | 2026-06-23 | 0 | 29 | 56 | 13 | 9 | 44 |
+| 360d | 2025-12-25 | 0 | 69 | 79 | 35 | 19 | 123 |
+| last720d | 2024-12-30 | 3 | 113 | 92 | 91 | 40 | 325 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for ninja lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:57:45Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:45:56Z._
